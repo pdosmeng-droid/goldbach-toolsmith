@@ -1,0 +1,72 @@
+{
+ "schema_version": 1,
+ "note": "demo slice of the 2026-12-01 snapshot; regenerate with the platform CLI",
+ "desk": {
+  "assignments": {
+   "L-goldbach-cut-18e2796d5b1f02703e2a8091": "working",
+   "L-goldbach-cut-b1840caafa76e733e60a11a1": "working"
+  }
+ },
+ "gaps": [
+  {
+   "id": "L-goldbach-two-gaussian-norm-prime-exceptions",
+   "generated": false,
+   "statement_sha256": "04898181ff2e781f1ebc19f4eb9a32fbb9cd5cc86fb1633e55cf2a362254f752",
+   "proved": true
+  },
+  {
+   "id": "L-goldbach-cut-18e2796d5b1f02703e2a8091",
+   "generated": true,
+   "statement_sha256": "dadcb9b840c79a6e91a85f261376e0aa1f34fdef4113ab2771b5ca216a93349e",
+   "proved": false
+  },
+  {
+   "id": "L-goldbach-cut-b1840caafa76e733e60a11a1",
+   "generated": true,
+   "statement_sha256": "544ca773e055cce993724776e5e20a50db47bc803865fe2e23c82e0c8ce0dbce",
+   "proved": false
+  },
+  {
+   "id": "L-goldbach-cut-096a2fe0a92f3743cd896f92",
+   "generated": true,
+   "statement_sha256": "f5dad7a176f1eca88b58a8bfa739893beca5344ca89eaef5d6a09d681b39e1e3",
+   "proved": false
+  },
+  {
+   "id": "L-goldbach-cut-a93480050665e7c7ad14b026",
+   "generated": true,
+   "statement_sha256": "5a0d449040c6087f874a72c3124ed5a826fb2e66c742574650883e7757b816da",
+   "proved": false
+  },
+  {
+   "id": "L-goldbach-cut-73ba2e7b574babbaab3c31cf",
+   "generated": true,
+   "statement_sha256": "c06ff38b292d2f6a50e580f27559f3fd562d5179950669bda1eda6e57431d679",
+   "proved": false
+  },
+  {
+   "id": "L-goldbach-cut-143692a735bfa610dec5254e",
+   "generated": true,
+   "statement_sha256": "cb55566a4bf731ecd01bf651643c848c76bff150a4f318e60d3c82a12cc937e2",
+   "proved": false
+  },
+  {
+   "id": "L-goldbach-cut-3e8fec3af7ee37ad032e7d14",
+   "generated": true,
+   "statement_sha256": "c9027f512df552a9419a4d347802508278b27eeceb0f62f61ffcd9ca9a093196",
+   "proved": true
+  },
+  {
+   "id": "L-goldbach-cut-1b92875e9035c2be6a938576",
+   "generated": true,
+   "statement_sha256": "686b944b34c28360025c5b259bcf01e66cb7fdbb7e2e02ce7aa8fda0c07c2106",
+   "proved": false
+  },
+  {
+   "id": "L-goldbach-cut-4ce228e2d9250a4ae7047926",
+   "generated": true,
+   "statement_sha256": "f0772957ba1fea57eb69e6cafc2e0ebf6a7465781f08356ee71b654d37668621",
+   "proved": false
+  }
+ ]
+}

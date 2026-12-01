@@ -1,0 +1,6 @@
+commit: uncommitted
+toolchain: lean 4.36.0
+command: lake env lean Probe.lean
+exit: state: error
+peak_rss_mb: -
+termination: unknown

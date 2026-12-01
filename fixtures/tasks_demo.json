@@ -1,0 +1,114 @@
+[
+ {
+  "id": "L-goldbach-cut-18e2796d5b1f02703e2a8091",
+  "plain_statement": {
+   "en": "At level three-fifths, bound the weighted sum over moduli of the largest phased sum of primitive nonprincipal twists over reduced classes.",
+   "zh": "在三分之五分布水平，对本原非主特征的扭和保留剩余类相位后，估计各模数上最大绝对值的加权总和。"
+  },
+  "track": "frontier-grh-and-zero-chains",
+  "points": 955,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-b1840caafa76e733e60a11a1",
+  "plain_statement": {
+   "zh": "L-goldbach-farey-buchstab-reflected-limit 的拆题前提 2/2",
+   "en": "Premise 2/2 of a cut of L-goldbach-farey-buchstab-reflected-limit"
+  },
+  "track": "farey-inverse-sieve",
+  "points": 931,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-096a2fe0a92f3743cd896f92",
+  "plain_statement": {
+   "zh": "L-goldbach-two-gaussian-norm-prime-exceptions 的拆题前提 3/3",
+   "en": "Premise 3/3 of a cut of L-goldbach-two-gaussian-norm-prime-exceptions"
+  },
+  "track": "exceptions",
+  "points": 905,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-a93480050665e7c7ad14b026",
+  "plain_statement": {
+   "en": "On that same asymmetric rough set the reflected Liouville sum is eventually at least minus nineteen fiftieths of the terminal sieve volume along even targets.",
+   "zh": "在同一个非对称粗筛集合上，充分大偶数的反射 Liouville 和不低于终筛体积的负五十分之十九。"
+  },
+  "track": "farey-inverse-sieve",
+  "points": 904,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-73ba2e7b574babbaab3c31cf",
+  "plain_statement": {
+   "en": "On the left half, exceptions for forced-three Chen pairs stay power-sparse.",
+   "zh": "区间左半段中强制三因子陈素数对的例外数为幂节省。"
+  },
+  "track": "exceptions",
+  "points": 894,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-143692a735bfa610dec5254e",
+  "plain_statement": {
+   "en": "One-sided loss at most n/128 from the short-lag half of the reflected within-cell differences",
+   "zh": "小滞后半边（t ≤ s）的反射块内差分贡献的单侧亏损不超过 n/128"
+  },
+  "track": "odd-character-interference",
+  "points": 893,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-3e8fec3af7ee37ad032e7d14",
+  "plain_statement": {
+   "en": "On the upper half of the digit-supported set, exceptions for unbalanced-prime Chen representations stay power-sparse.",
+   "zh": "数字支撑集上半部分中不平衡素因子陈表示的例外数为幂节省。"
+  },
+  "track": "exceptions",
+  "points": 890,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-1b92875e9035c2be6a938576",
+  "plain_statement": {
+   "zh": "L-goldbach-selberg-theta-single-log 的拆题前提 1/2",
+   "en": "Premise 1/2 of a cut of L-goldbach-selberg-theta-single-log"
+  },
+  "track": "rh-grh-windows",
+  "points": 887,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-4ce228e2d9250a4ae7047926",
+  "plain_statement": {
+   "zh": "L-goldbach-selberg-theta-single-log 的拆题前提 2/2",
+   "en": "Premise 2/2 of a cut of L-goldbach-selberg-theta-single-log"
+  },
+  "track": "rh-grh-windows",
+  "points": 887,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-two-gaussian-norm-prime-exceptions",
+  "plain_statement": {
+   "zh": "对模 9 非 5、8 的偶数，证明不能写成两个 x²+y²+1 型素数之和的例外总数具有幂节省。",
+   "en": "Obtain a power-saving exceptional set for sums of two primes of the form x²+y²+1 over even targets outside residues 5 and 8 modulo 9."
+  },
+  "track": "exceptions",
+  "role": "target",
+  "challenge_only": true,
+  "points": 1223,
+  "active_claims": 1,
+  "pending_verifications": 0
+ }
+]
